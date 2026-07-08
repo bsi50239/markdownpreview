@@ -48,3 +48,31 @@
 ### Clear
 
 * Click the **Clear** button to remove all content from both the editor and the preview in a single action.
+
+## Data Persistence
+
+All of the following data is automatically saved in `localStorage` and will be restored even after reloading the page.
+
+| **Key**               | Description                             |
+| --------------------- | --------------------------------------- |
+| `md-preview-content`  | Unsaved text in the editor              |
+| `md-preview-bubbles`  | List of added bubble Markdown content   |
+| `md-preview-split`    | Width ratio of the left and right panes |
+| `md-preview-fontsize` | Font size of the preview                |
+
+⚠️ **Note:** Sticky note content is not saved in `localStorage` in the current version and will be lost when the page is reloaded.
+
+## Dependencies
+
+| **Library**    | Purpose             | Version      |
+| -------------- | ------------------- | ------------ |
+| marked.js      | Markdown parser     | latest (CDN) |
+| html2canvas    | DOM to PNG export   | 1.4.1        |
+| highlight.js   | Syntax highlighting | 11.9.0       |
+| DM Sans        | UI font             | Google Fonts |
+| Lora           | Heading font        | Google Fonts |
+| JetBrains Mono | Code and label font | Google Fonts |
+
+---
+
+Markdown Preview · Design Component · 2026
